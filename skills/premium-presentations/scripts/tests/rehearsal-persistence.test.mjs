@@ -270,7 +270,7 @@ test('same-ms collision — a stubbed clock reused across runs must not collapse
   assert.equal(store.runs[1].ts, ts2, 'upsert keeps matching the current run id');
 });
 
-test('Codex round-3 — unload commits the in-flight segment, no pause/slide-change needed', async (t) => {
+test('Codex round-3 — pagehide commits the in-flight segment, no pause/slide-change needed', async (t) => {
   // Regression for the HIGH finding: onPopupUnload used to gate persistRun()
   // behind hasRehearsalData(), but elapsed time on the CURRENT slide only
   // lands in elapsedMs/slideMs via commitCurrentRehearsalSegment(), which
@@ -289,14 +289,14 @@ test('Codex round-3 — unload commits the in-flight segment, no pause/slide-cha
   await tick(5);
 
   popup.window.dispatchEvent(new popup.window.Event('beforeunload'));
-  popup.window.dispatchEvent(new popup.window.Event('unload'));       // double-fire, per real browsers
+  popup.window.dispatchEvent(new popup.window.Event('pagehide'));       // double-fire, per real browsers
 
   const persisted = popup.window.localStorage.getItem(REHEARSAL_KEY);
-  assert.ok(persisted, 'unload with uncommitted dwell time still persists a run');
+  assert.ok(persisted, 'pagehide with uncommitted dwell time still persists a run');
   const parsed = JSON.parse(persisted);
-  assert.equal(parsed.runs.length, 1, 'beforeunload+unload double-fire upserts one run, not two');
+  assert.equal(parsed.runs.length, 1, 'beforeunload+pagehide double-fire upserts one run, not two');
   assert.ok(Math.abs(parsed.runs[0].slideMs[0] - 37_000) < 1000,
-    'slide-1 dwell reflects the advanced clock even though nothing committed it before unload');
+    'slide-1 dwell reflects the advanced clock even though nothing committed it before pagehide');
 });
 
 test('popup closed before rehearsal ever started — nothing persisted', async (t) => {
@@ -307,10 +307,10 @@ test('popup closed before rehearsal ever started — nothing persisted', async (
   await tick(50);
 
   popup.window.dispatchEvent(new popup.window.Event('beforeunload'));
-  popup.window.dispatchEvent(new popup.window.Event('unload'));
+  popup.window.dispatchEvent(new popup.window.Event('pagehide'));
 
   assert.equal(popup.window.localStorage.getItem(REHEARSAL_KEY), null,
-    'rehearsal never started (never active) — unload must not write anything');
+    'rehearsal never started (never active) — pagehide must not write anything');
 });
 
 test('corrupt payload sanitization — malformed runs are dropped on read, valid run survives', async (t) => {
