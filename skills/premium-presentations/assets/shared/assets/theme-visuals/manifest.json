@@ -63,5 +63,18 @@
         "src": "clawd-map.webp"
       }
     ]
+  },
+  "ama": {
+    "visualIdentity": "white/oat negative space, cobalt routing, navy modules, gold endpoint",
+    "assets": [
+      {
+        "role": "hero",
+        "src": "ama-hero.webp"
+      },
+      {
+        "role": "map",
+        "src": "ama-map.webp"
+      }
+    ]
   }
 }

@@ -105,7 +105,7 @@ test('mobile controls meet touch target minimums', () => {
   assert.match(mobileBlock, /\.premium-controls__group[\s\S]+gap:\s*8px/);
 });
 
-test('theme font stacks avoid reported overused families and keep warm hierarchy split', () => {
+test('theme font stacks avoid overused families and preserve the AMA font contract', () => {
   const files = [
     'assets/studio/index.html',
     'assets/templates/premium-base.html',
@@ -119,6 +119,8 @@ test('theme font stacks avoid reported overused families and keep warm hierarchy
     'assets/templates/preview-cupertino.html',
     'assets/templates/clawd-base.html',
     'assets/templates/preview-clawd.html',
+    'assets/templates/ama-base.html',
+    'assets/templates/preview-ama.html',
     'assets/shared/premium-themes.css',
     'assets/shared/premium-controls.js',
     'assets/shared/premium-components.css',
@@ -126,7 +128,33 @@ test('theme font stacks avoid reported overused families and keep warm hierarchy
   const overusedFonts = /Instrument(?:\+| )Serif|Fraunces|Montserrat|DM(?:\+| )Sans|Newsreader|font-family:\s*['"]Inter['"]/i;
 
   for (const file of files) {
-    assert.doesNotMatch(read(file), overusedFonts, `${file} should avoid the reported overused theme fonts`);
+    const source = read(file);
+    if (file === 'assets/shared/premium-themes.css') {
+      const amaBlock = source.match(/html\[data-theme="ama"\]\s*\{[^}]+\}/)?.[0] ?? '';
+      assert.match(amaBlock, /--font-display:\s*'DM Sans'/, 'AMA should declare DM Sans for display text');
+      assert.match(amaBlock, /--font-body:\s*'DM Sans'/, 'AMA should declare DM Sans for body text');
+      assert.match(amaBlock, /--font-editorial:\s*'DM Sans'/, 'AMA should declare DM Sans for editorial text');
+      assert.match(amaBlock, /--font-mono:\s*'DM Mono'/, 'AMA should declare DM Mono for code text');
+
+      // DM Sans is an intentional AMA reference-font exception. Remove only
+      // that literal from the AMA token block; all other overused families,
+      // including any future additions to AMA, remain covered.
+      const checkedSource = source.replace(
+        /html\[data-theme="ama"\]\s*\{[^}]+\}/,
+        (block) => block.replace(/'DM Sans'/g, ''),
+      );
+      assert.doesNotMatch(checkedSource, overusedFonts, `${file} should avoid unapproved overused theme fonts`);
+    } else {
+      assert.doesNotMatch(source, overusedFonts, `${file} should avoid the reported overused theme fonts`);
+    }
+  }
+
+  const deckCss = read('assets/shared/premium-deck.css');
+  for (const family of ['DM Sans', 'DM Mono']) {
+    const face = deckCss.match(
+      new RegExp(`@font-face\\s*\\{[^}]*font-family:\\s*'${family}'[^}]*\\}`, 's'),
+    )?.[0] ?? '';
+    assert.match(face, /src:\s*url\(data:font\/woff2;base64,[A-Za-z0-9+/=]+\)/, `${family} must be embedded as a data-URI WOFF2`);
   }
 
   const themes = read('assets/shared/premium-themes.css');

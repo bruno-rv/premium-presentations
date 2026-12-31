@@ -189,6 +189,7 @@ passed on its command line.
 - `references/components.md`: reusable visual components and snippet IDs.
 - `references/examples.md`: copy-paste slide markup patterns.
 - `references/themes-red.md`: red theme rules.
+- `references/themes-ama.md`: AMA theme layouts and authoring rules.
 - `references/slide-spec-template.md`: deck planning template used by
   `scripts/new-deck.sh`.
 
