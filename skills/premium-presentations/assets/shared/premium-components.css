@@ -1204,6 +1204,777 @@
   }
 }
 
+/* AMA theme — square editorial components and portable reference hooks. */
+html[data-theme="ama"] .tag {
+  border-color: var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text-dim);
+}
+
+html[data-theme="ama"] .tag-accent {
+  background: var(--accent-dim);
+  border-color: var(--border-bright);
+  color: var(--accent-strong);
+}
+
+html[data-theme="ama"] .tag-green {
+  background: var(--green-dim);
+  color: var(--green);
+}
+
+html[data-theme="ama"] .tag-violet {
+  background: var(--violet-dim);
+  color: var(--violet);
+}
+
+html[data-theme="ama"] .compare-panel,
+html[data-theme="ama"] .compare-callout,
+html[data-theme="ama"] .glass-card,
+html[data-theme="ama"] .stage-card,
+html[data-theme="ama"] .code-window,
+html[data-theme="ama"] .terminal-window,
+html[data-theme="ama"] .setup-step,
+html[data-theme="ama"] .flow-node,
+html[data-theme="ama"] .checklist-item,
+html[data-theme="ama"] .stat-card,
+html[data-theme="ama"] .table-scroll {
+  border-radius: 0;
+  border-color: var(--border);
+}
+
+html[data-theme="ama"] .compare-panel,
+html[data-theme="ama"] .compare-callout,
+html[data-theme="ama"] .glass-card,
+html[data-theme="ama"] .stage-card,
+html[data-theme="ama"] .setup-step,
+html[data-theme="ama"] .flow-node,
+html[data-theme="ama"] .checklist-item,
+html[data-theme="ama"] .stat-card {
+  box-shadow: inset 0 0 0 1px var(--border);
+}
+
+html[data-theme="ama"] .compare-panel__title,
+html[data-theme="ama"] .compare-panel__lead,
+html[data-theme="ama"] .tl-year,
+html[data-theme="ama"] .tl-title,
+html[data-theme="ama"] .pipeline-stage__body h3,
+html[data-theme="ama"] .pipeline-stage__body h4,
+html[data-theme="ama"] .setup-step__title {
+  font-family: var(--font-display);
+  font-style: normal;
+  color: var(--text);
+}
+
+html[data-theme="ama"] .compare-panel__lead,
+html[data-theme="ama"] .tl-desc,
+html[data-theme="ama"] .tl-detail,
+html[data-theme="ama"] .pipeline-stage__body p {
+  color: var(--text-dim);
+  font-style: normal;
+}
+
+html[data-theme="ama"] .compare-split__vs {
+  border-color: var(--accent);
+  border-radius: 50%;
+  color: var(--accent-strong);
+  background: var(--surface);
+  animation: none;
+  box-shadow: 0 0 0 4px var(--surface), 0 0 0 5px var(--border);
+}
+
+html[data-theme="ama"] .timeline-grid::before {
+  height: 1px;
+  border-radius: 0;
+  background: var(--border);
+  opacity: 1;
+}
+
+html[data-theme="ama"] .tl-dot,
+html[data-theme="ama"] .pipeline-dot {
+  border-radius: 0;
+  border-color: var(--accent);
+  background: var(--surface);
+}
+
+html[data-theme="ama"] .tl-stat {
+  border-radius: 0;
+  background: var(--accent-dim);
+  color: var(--accent-strong);
+}
+
+html[data-theme="ama"] .stat-card {
+  background: var(--surface);
+  text-align: left;
+}
+
+html[data-theme="ama"] .stat-card::before {
+  height: 4px;
+  background: var(--accent);
+}
+
+html[data-theme="ama"] .stat-val {
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 3.2vw, 3.6rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+
+html[data-theme="ama"] .stat-lbl {
+  color: var(--text-dim);
+  font-family: var(--font-body);
+}
+
+html[data-theme="ama"] .bar-track,
+html[data-theme="ama"] .bar-fill {
+  border-radius: 0;
+}
+
+html[data-theme="ama"] .bar-track {
+  background: var(--surface2);
+  border-color: var(--border);
+}
+
+html[data-theme="ama"] .bar-fill {
+  background: var(--accent);
+  color: #FFFFFF;
+}
+
+html[data-theme="ama"] .bar-label,
+html[data-theme="ama"] .setup-step__badge,
+html[data-theme="ama"] .flow-node__title,
+html[data-theme="ama"] .live-flow__banner,
+html[data-theme="ama"] .pipeline-stage__body h3,
+html[data-theme="ama"] .pipeline-stage__body h4 {
+  font-family: var(--font-mono);
+}
+
+html[data-theme="ama"] .bar-label,
+html[data-theme="ama"] .setup-step__badge,
+html[data-theme="ama"] .flow-node__title {
+  color: var(--accent-strong);
+}
+
+html[data-theme="ama"] .live-flow__banner {
+  border-radius: 0;
+  border-color: var(--border);
+  background: var(--surface);
+  color: var(--accent-strong);
+}
+
+html[data-theme="ama"] .flow-node {
+  background: var(--surface);
+}
+
+html[data-theme="ama"] .flow-node.is-active {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+
+html[data-theme="ama"] .flow-arrow__line,
+html[data-theme="ama"] .pipeline-line {
+  background: var(--border);
+}
+
+html[data-theme="ama"] .terminal-window,
+html[data-theme="ama"] .code-window {
+  background: var(--code-bg);
+}
+
+html[data-theme="ama"] .terminal-window__bar,
+html[data-theme="ama"] .code-window__chrome {
+  border-radius: 0;
+  background: var(--term-bar);
+  border-bottom-color: var(--line-dark, #143D4A);
+}
+
+html[data-theme="ama"] .terminal-window__title {
+  color: #C9D6DC;
+}
+
+html[data-theme="ama"] .checklist-item {
+  border-color: var(--border);
+  background: var(--surface2);
+  box-shadow: inset 4px 0 0 var(--gold), inset 0 0 0 1px var(--border);
+  color: var(--text-dim);
+}
+
+html[data-theme="ama"] .checklist-item strong {
+  color: var(--text);
+}
+
+html[data-theme="ama"] .table-scroll,
+html[data-theme="ama"] .ama-data-grid {
+  overflow: auto;
+  border-radius: 0;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: inset 4px 0 0 var(--accent), inset 0 0 0 1px var(--border);
+}
+
+html[data-theme="ama"] .data-table,
+html[data-theme="ama"] table.cmp {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-body);
+}
+
+html[data-theme="ama"] .data-table th,
+html[data-theme="ama"] table.cmp th {
+  background: var(--surface2);
+  border-bottom: 2px solid var(--text);
+  color: var(--text-dim);
+  font-family: var(--font-mono);
+  font-weight: 500;
+  letter-spacing: 0.1em;
+}
+
+html[data-theme="ama"] .data-table td,
+html[data-theme="ama"] table.cmp td {
+  border-top: 0;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-dim);
+}
+
+html[data-theme="ama"] table.cmp td:first-child,
+html[data-theme="ama"] .data-table th[scope="row"] {
+  color: var(--text);
+  font-family: var(--font-mono);
+}
+
+html[data-theme="ama"] .data-table tr.hit.on td,
+html[data-theme="ama"] table.cmp tr.hit.on td {
+  box-shadow: inset 0 4px 0 var(--accent), inset 0 -4px 0 var(--accent);
+}
+
+html[data-theme="ama"] .data-table tr.hit.on > :is(th, td):first-child,
+html[data-theme="ama"] table.cmp tr.hit.on > :is(th, td):first-child {
+  box-shadow: inset 4px 0 0 var(--accent), inset 0 4px 0 var(--accent), inset 0 -4px 0 var(--accent);
+}
+
+html[data-theme="ama"] .data-table code,
+html[data-theme="ama"] table.cmp code {
+  border-radius: 0;
+  background: var(--code-bg);
+  color: var(--code-text);
+}
+
+/* Optional AMA hooks. Their markup remains plain HTML and can be omitted. */
+html[data-theme="ama"] .ama-schedule {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  position: relative;
+  padding: clamp(16px, 2vw, 26px);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0;
+  box-shadow: inset 4px 0 0 var(--accent), inset 0 0 0 1px var(--border);
+}
+
+html[data-theme="ama"] .ama-schedule::before {
+  content: '';
+  position: absolute;
+  left: -60px;
+  top: 8%;
+  bottom: 8%;
+  width: 44px;
+  background: radial-gradient(circle, var(--border) 1.5px, transparent 2px) 0 0 / 22px 22px;
+  pointer-events: none;
+}
+
+html[data-theme="ama"] .ama-schedule__header,
+html[data-theme="ama"] .ama-schedule__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+html[data-theme="ama"] .ama-schedule__list {
+  list-style: none;
+  margin: 0;
+  padding: 6px 0 0;
+}
+
+html[data-theme="ama"] .ama-schedule__row,
+html[data-theme="ama"] .ama-schedule__list li {
+  display: grid;
+  grid-template-columns: 2.4rem minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+  min-height: 3.1rem;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+  font-family: var(--font-body);
+}
+
+html[data-theme="ama"] .ama-schedule__tag,
+html[data-theme="ama"] .ama-schedule__code {
+  color: var(--accent-strong);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+}
+
+html[data-theme="ama"] .ama-schedule__title {
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 0.96rem;
+}
+
+html[data-theme="ama"] .ama-schedule__pill,
+html[data-theme="ama"] .ama-schedule__time {
+  border-radius: 999px;
+  background: var(--accent-dim);
+  color: var(--accent-strong);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.06em;
+  padding: 0.35rem 0.6rem;
+  text-transform: uppercase;
+}
+
+html[data-theme="ama"] .ama-schedule__rule {
+  width: 72px;
+  height: 3px;
+  margin-top: 12px;
+  background: var(--accent);
+}
+
+@media (max-width: 768px) {
+  html[data-theme="ama"] .ama-schedule::before {
+    display: none;
+  }
+}
+
+html[data-theme="ama"] .ama-live-dot {
+  color: var(--accent-strong);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+}
+
+html[data-theme="ama"] .ama-speaker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+  color: var(--text);
+  font-family: var(--font-body);
+}
+
+html[data-theme="ama"] .ama-speaker__avatar {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  background: var(--accent);
+  color: #FFFFFF;
+  font-family: var(--font-mono);
+  font-size: 1rem;
+}
+
+html[data-theme="ama"] .ama-speaker strong,
+html[data-theme="ama"] .ama-speaker small {
+  display: block;
+}
+
+html[data-theme="ama"] .ama-speaker small {
+  margin-top: 3px;
+  color: var(--text-dim);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+html[data-theme="ama"] .ama-agenda-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  width: 100%;
+  margin-top: clamp(20px, 3vh, 36px);
+  border-top: 2px solid var(--text);
+}
+
+html[data-theme="ama"] .ama-topic-card {
+  min-width: 0;
+  min-height: 19rem;
+  padding: 20px 22px 18px;
+  border: 0;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  background: var(--surface);
+  box-shadow: inset 4px 0 0 var(--text), inset 0 0 0 1px var(--border);
+}
+
+html[data-theme="ama"] .ama-topic-card:last-child {
+  border-right: 0;
+}
+
+html[data-theme="ama"] .ama-topic-card:nth-child(2n) {
+  background: var(--surface2);
+}
+
+html[data-theme="ama"] .ama-topic-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+  color: var(--accent-strong);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+html[data-theme="ama"] .ama-topic-card h3 {
+  margin-top: 16px;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: clamp(1.05rem, 1.5vw, 1.35rem);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+html[data-theme="ama"] .ama-topic-card ol {
+  margin: 14px 0 0;
+  padding-left: 1.2rem;
+  color: var(--text-dim);
+  font-family: var(--font-body);
+  font-size: 0.86rem;
+  line-height: 1.65;
+}
+
+html[data-theme="ama"] .ama-panel {
+  min-height: 16rem;
+  padding: 24px 26px;
+  border-radius: 0;
+  background: var(--surface);
+  box-shadow: inset 4px 0 0 var(--text), inset 0 0 0 1px var(--border);
+}
+
+html[data-theme="ama"] .ama-panel--accent {
+  background: #F4F9FF;
+  box-shadow: inset 5px 0 0 var(--accent), inset 0 0 0 2px var(--accent);
+}
+
+html[data-theme="ama"] .ama-panel__eyebrow {
+  color: var(--accent-strong);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+html[data-theme="ama"] .ama-panel h3 {
+  margin-top: 14px;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.3vw, 2rem);
+  font-weight: 500;
+}
+
+html[data-theme="ama"] .ama-panel p,
+html[data-theme="ama"] .ama-panel li {
+  color: var(--text-dim);
+  font-family: var(--font-body);
+  line-height: 1.5;
+}
+
+html[data-theme="ama"] .ama-table {
+  width: 100%;
+  font-size: 1.1rem;
+}
+
+html[data-theme="ama"] .ama-table caption {
+  padding: 0.8rem 1rem;
+  color: var(--text-dim);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+html[data-theme="ama"] .ama-table th,
+html[data-theme="ama"] .ama-table td {
+  min-height: 3.2rem;
+  padding: 0.85rem 1rem;
+}
+
+html[data-theme="ama"] .ama-table tbody th[scope="row"] {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+html[data-theme="ama"] .ama-motion-slide .setup-flow {
+  width: 100%;
+  max-width: 1120px;
+  margin-top: clamp(32px, 5vh, 58px);
+  flex-wrap: nowrap;
+  gap: clamp(12px, 2vw, 24px);
+}
+
+html[data-theme="ama"] .ama-motion-slide .setup-step {
+  flex: 1 1 0;
+  max-width: none;
+  min-height: 190px;
+  padding: 26px 28px;
+  text-align: left;
+}
+
+html[data-theme="ama"] .ama-motion-slide .setup-step__badge {
+  font-size: 0.82rem;
+  letter-spacing: 0.1em;
+}
+
+html[data-theme="ama"] .ama-motion-slide .setup-step__title {
+  margin-top: 16px;
+  font-size: clamp(1.7rem, 3vw, 2.45rem);
+}
+
+html[data-theme="ama"] .ama-motion-slide .setup-step .tag {
+  margin-top: auto;
+  font-size: 0.78rem;
+}
+
+html[data-theme="ama"] .ama-motion-slide .setup-flow__arrow {
+  color: var(--accent-strong);
+  font-size: 1.8rem;
+}
+
+html[data-theme="ama"] .ama-question-slide {
+  background: var(--bg);
+}
+
+html[data-theme="ama"] .ama-question-reveal {
+  width: min(100%, 62rem);
+  margin-top: 1.4rem;
+  padding: 0;
+  border-radius: 0;
+  background: var(--surface);
+  box-shadow: inset 4px 0 0 var(--accent), inset 0 0 0 1px var(--border);
+}
+
+html[data-theme="ama"] .ama-question-reveal summary {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 20px 24px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--text);
+  font-family: var(--font-body);
+}
+
+html[data-theme="ama"] .ama-question-reveal summary::-webkit-details-marker {
+  display: none;
+}
+
+html[data-theme="ama"] .ama-question-reveal__label {
+  color: var(--accent-strong);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+html[data-theme="ama"] .ama-question-reveal__answer {
+  padding: 0 24px 22px;
+  border-top: 1px solid var(--border);
+  color: var(--text-dim);
+  font-family: var(--font-body);
+}
+
+html[data-theme="ama"] .ama-question-reveal__rule {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  margin-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+html[data-theme="ama"] .ama-question-reveal__rule span {
+  padding: 10px 12px 0 0;
+  color: var(--accent-strong);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+html[data-theme="ama"] .ama-question {
+  background: var(--bg);
+}
+
+html[data-theme="ama"] .ama-answer {
+  width: min(100%, 62rem);
+  margin-top: 1.4rem;
+  padding: 22px 26px 24px;
+  border-radius: 0;
+  background: var(--surface);
+  box-shadow: inset 4px 0 0 var(--accent), inset 0 0 0 1px var(--border);
+}
+
+html[data-theme="ama"] .ama-answer strong {
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.4vw, 2rem);
+  font-weight: 500;
+}
+
+html[data-theme="ama"] .ama-answer p {
+  margin-top: 8px;
+  color: var(--text-dim);
+  font-family: var(--font-body);
+  font-size: 1.08rem;
+}
+
+html[data-theme="ama"] .ama-answer__rule {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  margin-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+html[data-theme="ama"] .ama-answer__rule span {
+  padding: 10px 12px 0 0;
+  color: var(--accent-strong);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+html[data-theme="ama"] .ama-question-list,
+html[data-theme="ama"] .ama-ql {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: clamp(18px, 2vw, 26px);
+  color: #FFFFFF;
+  background: linear-gradient(160deg, #0B2026 0%, #143843 100%);
+  background-color: #0B2026;
+  box-shadow: inset 0 4px 0 var(--accent);
+}
+
+html[data-theme="ama"] .ama-question-list__header,
+html[data-theme="ama"] .ama-ql-h {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  color: var(--gold);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+html[data-theme="ama"] .ama-question-list__items,
+html[data-theme="ama"] .ama-question-list ol,
+html[data-theme="ama"] .ama-ql ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+html[data-theme="ama"] .ama-question-list__item,
+html[data-theme="ama"] .ama-question-list li,
+html[data-theme="ama"] .ama-ql li {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+  min-height: 2.7rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  color: #FFFFFF;
+  font-family: var(--font-body);
+}
+
+html[data-theme="ama"] .ama-question-list__index,
+html[data-theme="ama"] .ama-ql li i {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  border-radius: 50%;
+  color: var(--gold);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-style: normal;
+}
+
+html[data-theme="ama"] .ama-banner,
+html[data-theme="ama"] .ama-ban {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: clamp(16px, 2.5vw, 28px);
+  align-items: center;
+  padding: 16px 24px 16px 28px;
+  color: #FFFFFF;
+  background: linear-gradient(120deg, #0B2026 0%, #173C47 100%);
+  box-shadow: inset 6px 0 0 var(--accent);
+}
+
+html[data-theme="ama"] .ama-banner strong,
+html[data-theme="ama"] .ama-ban > b {
+  color: #FFFFFF;
+  font-family: var(--font-display);
+  font-weight: 600;
+}
+
+html[data-theme="ama"] .ama-banner p,
+html[data-theme="ama"] .ama-ban p {
+  margin: 0;
+  padding-left: 24px;
+  border-left: 1px solid rgba(255, 255, 255, 0.18);
+  color: #C9D6DC;
+  font-family: var(--font-body);
+}
+
+html[data-theme="ama"] .ama-diagram {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  box-shadow: inset 4px 0 0 var(--accent), inset 0 0 0 1px var(--border);
+}
+
+html[data-theme="ama"] .ama-diagram svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+html[data-theme="ama"] .ama-divider {
+  border-left: 4px solid var(--accent);
+  padding-left: 1rem;
+}
+
 /* ============================================================
    3D MODES (html[data-3d]) — must stay at the END of this file
    so depth tiers compose over earlier component rules. JS

@@ -873,7 +873,7 @@
   // identified by rehearsalRunTs (assigned on the first start after a reset).
   // Committed on pauseRehearsal (primary boundary) and onPopupUnload
   // (crash-safety); upsert-by-ts makes pause→resume→pause and
-  // beforeunload+unload double-fire idempotent (ADR-2).
+  // beforeunload+pagehide double-fire idempotent (ADR-2).
 
   const REHEARSAL_PREFIX = 'premium-rehearsal:';
   const REHEARSAL_MAX_RUNS = 10;
@@ -920,7 +920,7 @@
     return (s && Number.isFinite(s.totalMs)) ? s.totalMs : 0;
   }
 
-  // Upsert-by-ts: pause→resume→pause and beforeunload+unload are idempotent.
+  // Upsert-by-ts: pause→resume→pause and beforeunload+pagehide are idempotent.
   function persistRun() {
     commitCurrentRehearsalSegment(Date.now());
     if (!hasRehearsalData()) return;                 // pollution guard
@@ -1800,7 +1800,7 @@
   }
 
   function onPopupUnload() {
-    // Crash-safety net (ADR-2): beforeunload+unload double-fire is harmless —
+    // Crash-safety net (ADR-2): beforeunload+pagehide double-fire is harmless —
     // persistRun() upserts by rehearsalRunTs. Don't precheck hasRehearsalData()
     // here — the in-flight segment (time on the CURRENT slide) isn't reflected
     // in elapsedMs/slideMs until persistRun's own commitCurrentRehearsalSegment()
@@ -1850,7 +1850,7 @@
       buildPopupDom();
       updateDiag();
       window.addEventListener('beforeunload', onPopupUnload);
-      window.addEventListener('unload', onPopupUnload);
+      window.addEventListener('pagehide', onPopupUnload);
       return;
     }
 

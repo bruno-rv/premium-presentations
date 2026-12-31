@@ -204,6 +204,46 @@ html[data-theme="clawd"] {
   --term-text: #48433c;
 }
 
+/* AMA theme: oat paper, navy ink, cobalt diagrams, and restrained gold. */
+html[data-theme="ama"] {
+  --font-display: 'DM Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'DM Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-editorial: 'DM Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --bg: #EEEDE9;
+  --surface: #FFFFFF;
+  --surface2: #F9F7F4;
+  --border: #C4CCD6;
+  --border-bright: #8ACAFF;
+  --text: #1B3139;
+  --text-dim: #5A6F77;
+  --accent: #006DEB;
+  --accent-strong: #005BC4;
+  --accent-dim: rgba(0, 109, 235, 0.10);
+  --accent2: #4A9EFF;
+  --gold: #D4AF37;
+  --gold-dim: rgba(212, 175, 55, 0.16);
+  --orange: #B26B3B;
+  --orange-dim: rgba(178, 107, 59, 0.12);
+  --cyan: #1B5162;
+  --cyan-dim: rgba(27, 81, 98, 0.12);
+  --green: #007A52;
+  --green-dim: rgba(0, 169, 114, 0.12);
+  --red: #B42318;
+  --red-dim: rgba(180, 35, 24, 0.10);
+  --blue: #016BC1;
+  --violet: #5B43B7;
+  --violet-dim: rgba(91, 67, 183, 0.10);
+  --code-bg: #0B2026;
+  --code-text: #E8EEF1;
+  --progress-gradient: linear-gradient(90deg, #006DEB, #4A9EFF);
+  --grain-opacity: 0;
+  --flow-glow-alpha: 18%;
+  --term-bg: #0B2026;
+  --term-bar: #143D4A;
+  --term-text: #E8EEF1;
+}
+
 html[data-theme="cupertino"] .slide {
   background:
     radial-gradient(

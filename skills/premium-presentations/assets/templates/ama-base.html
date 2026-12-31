@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="{{THEME}}" data-parallax="off" data-3d="off" data-motion-profile="workshop" data-theme-label-ama="AMA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{TITLE}}</title>
+<link rel="stylesheet" href="{{SHARED}}premium-themes.css">
+<link rel="stylesheet" href="{{SHARED}}premium-deck.css">
+<link rel="stylesheet" href="{{SHARED}}premium-components.css">
+<link rel="stylesheet" href="{{SHARED}}premium-design-power.css">
+<link rel="stylesheet" href="{{SHARED}}premium-diagrams.css">
+<link rel="stylesheet" href="{{SHARED}}premium-annotations.css">
+<link rel="stylesheet" href="{{SHARED}}premium-extras.css">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="Premium Presentations AMA deck">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{TITLE}}">
+</head>
+<body>
+<div class="deck" id="deck">
+
+<!-- SLIDE 1 — COVER + SCHEDULE -->
+<section id="slide-1" class="slide slide--title slide--split ama-cover" data-nav-title="{{TITLE}}" data-theme-visual="off">
+  <div class="split ama-cover__layout">
+    <div class="ama-cover__copy">
+      <p class="slide__subtitle reveal">ASK ME ANYTHING · SESSÃO 01</p>
+      <h1 class="slide__display reveal">{{TITLE}}</h1>
+      <p class="slide__body reveal">Uma conversa prática para transformar perguntas vagas em decisões verificáveis.</p>
+      <div class="ama-speaker reveal">
+        <span class="ama-speaker__avatar" aria-hidden="true">A</span>
+        <span><strong>Facilitação AMA</strong><small>formação prática · dados e agentes</small></span>
+      </div>
+    </div>
+    <aside class="panel ama-schedule reveal" aria-label="Roteiro da sessão">
+      <div class="ama-schedule__header"><span>Roteiro da sessão</span><span class="ama-schedule__pill">ao vivo</span></div>
+      <div class="ama-schedule__row"><span class="ama-schedule__tag">B1</span><span>Pergunta e contexto</span><span class="ama-schedule__pill">10 min</span></div>
+      <div class="ama-schedule__row"><span class="ama-schedule__tag">B2</span><span>Recuperação e memória</span><span class="ama-schedule__pill">10 min</span></div>
+      <div class="ama-schedule__row"><span class="ama-schedule__tag">B3</span><span>Padrões e segurança</span><span class="ama-schedule__pill">10 min</span></div>
+      <div class="ama-schedule__row"><span class="ama-schedule__tag">B4</span><span>Implementação assistida</span><span class="ama-schedule__pill">10 min</span></div>
+      <div class="ama-schedule__row"><span class="ama-schedule__tag">+</span><span>Fecho e perguntas</span><span class="ama-schedule__pill">5 min</span></div>
+    </aside>
+  </div>
+  <aside class="notes">A capa apresenta a sessão como uma conversa guiada: cinco blocos curtos dão previsibilidade ao público, enquanto o destaque azul reserva atenção para o tema e para o próximo passo.</aside>
+</section>
+
+<!-- SLIDE 2 — AGENDA / PANELS -->
+<section id="slide-2" class="slide slide--content ama-agenda" data-nav-title="Agenda">
+  <p class="slide__label reveal">Agenda · cinco blocos</p>
+  <h2 class="slide__heading reveal">O que vamos <span class="accent">resolver hoje</span></h2>
+  <div class="ama-agenda-grid reveal">
+    <article class="panel ama-topic-card">
+      <div class="ama-topic-card__head"><span>B1</span><small>10 min</small></div>
+      <h3>Pergunta e contexto</h3>
+      <ol><li>definir o problema</li><li>separar sinal de ruído</li><li>escolher a fonte certa</li></ol>
+    </article>
+    <article class="panel ama-topic-card">
+      <div class="ama-topic-card__head"><span>B2</span><small>10 min</small></div>
+      <h3>Recuperação e memória</h3>
+      <ol><li>buscar o trecho útil</li><li>guardar o que muda</li><li>reavaliar a resposta</li></ol>
+    </article>
+    <article class="panel ama-topic-card">
+      <div class="ama-topic-card__head"><span>B3</span><small>10 min</small></div>
+      <h3>Padrões e segurança</h3>
+      <ol><li>limitar a autonomia</li><li>validar o resultado</li><li>registrar a decisão</li></ol>
+    </article>
+    <article class="panel ama-topic-card">
+      <div class="ama-topic-card__head"><span>B4</span><small>10 min</small></div>
+      <h3>Implementação assistida</h3>
+      <ol><li>escrever o contrato</li><li>testar a borda</li><li>entregar uma prova</li></ol>
+    </article>
+  </div>
+  <div class="why-panel reveal"><strong>Para levar</strong><p>A pergunta certa reduz o espaço de soluções antes de qualquer ferramenta entrar em cena.</p></div>
+  <aside class="notes">A agenda organiza a sessão por decisões, não por nomes de ferramentas. Cada bloco começa com uma pergunta, reúne evidência e termina com um critério que pode ser aplicado fora da sala.</aside>
+</section>
+
+<!-- SLIDE 3 — MODULE MARKER -->
+<section id="slide-3" class="slide slide--divider ama-module-marker" data-nav-title="B1 · Pergunta e contexto">
+  <div class="slide__number reveal" aria-hidden="true">01</div>
+  <div class="ama-module__head reveal"><span class="ama-module-badge" aria-hidden="true">B1</span><div><p class="slide__label">Módulo 01 · pergunta e contexto</p><h2 class="slide__heading">Antes da resposta,<br><span class="accent">escolha o problema</span></h2></div></div>
+  <div class="content-grid reveal">
+    <div><p class="slide__body">Contexto bom é curto, explícito e suficiente para alguém discordar dele.</p><div class="why-panel"><strong>Regra do módulo</strong><p>Defina a pergunta, a fonte e o critério antes de escolher uma ferramenta.</p></div></div>
+    <div class="ama-question-list"><div class="ama-question-list__header"><span>O que vamos responder</span><span>3 perguntas</span></div><ol class="ama-question-list__items"><li><span class="ama-question-list__index">1</span><span>Qual contexto é suficiente?</span></li><li><span class="ama-question-list__index">2</span><span>Que evidência muda a decisão?</span></li><li><span class="ama-question-list__index">3</span><span>Onde o processo deve parar?</span></li></ol></div>
+  </div>
+  <aside class="notes">O módulo começa com uma regra de trabalho e três perguntas verificáveis. A coluna escura concentra as perguntas que orientam a conversa; a coluna clara preserva o critério que será usado para avaliar as respostas.</aside>
+</section>
+
+<!-- SLIDE 4 — TWO PANELS -->
+<section id="slide-4" class="slide slide--split ama-panel-slide" data-nav-title="Do pedido ao contrato">
+  <p class="slide__label reveal">B1 · contraste</p>
+  <h2 class="slide__heading reveal">O pedido vira útil quando ganha <span class="accent">contrato</span></h2>
+  <div class="split reveal">
+    <article class="panel">
+      <span class="ama-panel__eyebrow">Pedido solto</span>
+      <h3>“Faz isto melhor.”</h3>
+      <p>Não define saída, limite, fonte nem o que conta como bom resultado.</p>
+      <ul><li>objetivo implícito</li><li>contexto misturado</li><li>avaliação subjetiva</li></ul>
+    </article>
+    <article class="panel">
+      <span class="ama-panel__eyebrow">Contrato mínimo</span>
+      <h3>“Responde com evidência.”</h3>
+      <p>Explicita a tarefa, o formato de saída e a regra para dizer “não sei”.</p>
+      <ul><li>critério observável</li><li>fonte delimitada</li><li>falha segura</li></ul>
+    </article>
+  </div>
+  <div class="why-panel reveal"><strong>O que observar</strong><p>Se duas pessoas não conseguem avaliar a saída com a mesma regra, o pedido ainda não é um contrato.</p></div>
+  <aside class="notes">Um pedido solto depende da interpretação de quem o recebe. Um contrato mínimo torna a saída observável: define objetivo, formato, fonte e a condição de falha. Isso reduz discussões sobre gosto e aumenta a qualidade da revisão.</aside>
+</section>
+
+<!-- SLIDE 5 — ACTUAL TABLE -->
+<section id="slide-5" class="slide ama-table-slide" data-nav-title="Matriz de decisão">
+  <p class="slide__label reveal">B1 · matriz de decisão</p>
+  <h2 class="slide__heading reveal">Escolha a intervenção pelo <span class="accent">sintoma</span></h2>
+  <div class="table-scroll reveal">
+    <table class="data-table ama-table">
+      <caption>Como escolher o próximo experimento</caption>
+      <thead><tr><th scope="col">Sinal observado</th><th scope="col">Pergunta de diagnóstico</th><th scope="col">Primeiro teste</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Resposta inventa fatos</th><td>Falta fonte confiável?</td><td>recuperação com citação</td></tr>
+        <tr><th scope="row">Resposta correta, mas inútil</th><td>O formato está definido?</td><td>contrato de saída</td></tr>
+        <tr><th scope="row">Resposta inconsistente</th><td>O contexto muda?</td><td>memória explícita</td></tr>
+        <tr><th scope="row">Processo caro demais</th><td>Qual passo pode falhar cedo?</td><td>limite + avaliação</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <aside class="notes">A matriz liga sintomas a testes pequenos. Ela evita trocar de arquitetura por reflexo: primeiro identifica se o problema é conhecimento, formato, contexto ou custo; depois escolhe a menor intervenção que pode confirmar a hipótese.</aside>
+</section>
+
+<!-- SLIDE 6 — NATIVE SETUP FLOW / MOTION -->
+<section id="slide-6" class="slide ama-motion-slide" data-nav-title="Fluxo em movimento">
+  <p class="slide__label reveal">B2 · fluxo em movimento</p>
+  <h2 class="slide__heading reveal">A evidência atravessa o sistema em <span class="accent">três passos</span></h2>
+  <div class="setup-flow reveal">
+    <div class="setup-step ama-pop"><p class="setup-step__badge">01 · PERGUNTA</p><p class="setup-step__title">Clarear</p><span class="tag tag-accent">intenção + limite</span></div>
+    <div class="setup-flow__arrow" aria-hidden="true">→</div>
+    <div class="setup-step ama-flip"><p class="setup-step__badge">02 · BUSCA</p><p class="setup-step__title">Recuperar</p><span class="tag tag-gold">fonte útil</span></div>
+    <div class="setup-flow__arrow" aria-hidden="true">→</div>
+    <div class="setup-step ama-grow"><p class="setup-step__badge">03 · RESPOSTA</p><p class="setup-step__title">Decidir</p><span class="tag tag-green">evidência</span></div>
+  </div>
+  <svg class="ama-motion-rail reveal" viewBox="0 0 960 54" role="img" aria-label="Linha de decisão entre os três passos" width="100%" height="54"><path class="ama-draw" pathLength="1" d="M20 27 H940" fill="none" stroke="var(--accent)" stroke-width="2"></path><circle class="ama-endpoint" cx="20" cy="27" r="5" fill="var(--accent)"></circle><circle class="ama-endpoint" cx="940" cy="27" r="5" fill="var(--accent)"></circle></svg>
+  <aside class="notes">O fluxo em três passos representa uma sequência causal: clarificar a intenção, recuperar uma fonte útil e devolver uma decisão com evidência. O movimento de entrada é ornamental; os rótulos carregam o significado mesmo com animação reduzida.</aside>
+</section>
+
+<!-- SLIDE 7 — NATIVE QUESTION REVEAL -->
+<section id="slide-7" class="slide ama-question" data-nav-title="Pergunta aberta">
+  <p class="slide__label reveal">Pergunta aberta</p>
+  <h2 class="slide__heading reveal">Qual é o menor passo que já muda a <span class="accent">decisão</span>?</h2>
+  <p class="ama-wait slide__body reveal">Pense em um experimento que produza evidência em menos de uma hora.</p>
+  <div class="panel why-panel ama-answer reveal" aria-live="polite">
+    <strong>Começar pelo simples é uma estratégia de risco.</strong>
+    <p>Escolha uma fonte, uma pergunta, uma saída e uma regra de aceitação.</p>
+    <div class="ama-answer__rule"><span>fonte</span><span>pergunta</span><span>saída</span><span>aceitação</span></div>
+  </div>
+  <aside class="notes">A pergunta abre espaço para participação antes da conclusão. A resposta propõe um experimento pequeno e completo: uma fonte, uma pergunta, uma saída e uma regra de aceitação. Esse recorte permite aprender sem comprometer todo o sistema.</aside>
+</section>
+
+<!-- SLIDE 8 — CLOSE -->
+<section id="slide-8" class="slide slide--quote ama-close" data-nav-title="Fecho">
+  <p class="slide__subtitle reveal">AMA · fecho</p>
+  <div class="reveal"><div class="slide__quote-mark" aria-hidden="true">?</div></div>
+  <div class="reveal"><blockquote>Comece pelo simples.<br><span class="accent">Evolua com evidência.</span></blockquote></div>
+  <p class="slide__body reveal">A próxima pergunta já é parte da próxima melhoria.</p>
+  <aside class="notes">O fecho transforma a sessão em uma regra de trabalho: começar pequeno reduz o risco, e a evidência decide quando vale evoluir. A pergunta permanece aberta para conectar a aprendizagem ao próximo experimento.</aside>
+</section>
+
+</div>
+<script src="{{SHARED}}premium-controller.js" defer></script>
+<script src="{{SHARED}}premium-design-power.js" defer></script>
+<script src="{{SHARED}}premium-controls.js" defer></script>
+<script src="{{SHARED}}premium-annotations.js" defer></script>
+<script src="{{SHARED}}premium-timer.js" defer></script>
+<script src="{{SHARED}}premium-tts.js" defer></script>
+<script src="{{SHARED}}premium-search.js" defer></script>
+<script src="{{SHARED}}premium-clicker.js" defer></script>
+<script src="{{SHARED}}premium-og-cover.js" defer></script>
+<script src="{{SHARED}}premium-slide-content.js" defer></script>
+<script src="{{SHARED}}premium-presenter.js" defer></script>
+<script src="{{SHARED}}slide-engine.js" defer></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    new SlideEngine();
+  });
+</script>
+</body>
+</html>
